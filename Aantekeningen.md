@@ -1,14 +1,20 @@
 ## JS course aantekeningen: 
 
 ### Verschillen
-HTML is het zelfstandig naamwoord. Het vertelt je wat het is. 
-Bijvoorbeeld: <p> betekend paragraaf.
+**HTML** 
+Is het zelfstandig naamwoord. Het vertelt je wat het is. 
 
-CCS is het bijvoegelijk naamwoord. Het geeft informatie mee.
-Bijvoorbeeld: p {color: red} betekend dat de tekst rood is.
+Voorbeeld <p> betekend paragraaf.
 
-JavaScript is het werkwoord. Hier doe je iets mee. 
-p.hide() betekend hide de paragraaf
+**CCS** 
+Is het bijvoegelijk naamwoord. Het geeft informatie mee.
+
+Voorbeeld: p {color: red} betekend dat de tekst rood is.
+
+**JavaScript** 
+Is het werkwoord. Hier doe je iets mee. 
+
+Voorbeeld: p.hide() betekend hide de paragraaf
 
 
 ### Value
